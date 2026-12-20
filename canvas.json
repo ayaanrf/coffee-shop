@@ -1,0 +1,58 @@
+{
+  "artboards": [
+    {
+      "file": "Main.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 1250,
+      "title": "Home",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Menu.dc.html",
+      "x": 1360,
+      "y": 0,
+      "w": 1280,
+      "h": 1400,
+      "title": "Menu",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Story.dc.html",
+      "x": 2720,
+      "y": 0,
+      "w": 1280,
+      "h": 1600,
+      "title": "Our story",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Visit.dc.html",
+      "x": 4080,
+      "y": 0,
+      "w": 1280,
+      "h": 1250,
+      "title": "Visit",
+      "expand": "fill",
+      "is_interactive": true
+    }
+  ],
+  "annotations": [
+    {
+      "id": "title",
+      "x": 0,
+      "y": -300,
+      "w": 240,
+      "maxW": 5360,
+      "text": "Ember Street Coffee website",
+      "kind": "title1"
+    }
+  ],
+  "launch": {
+    "view": "canvas"
+  }
+}

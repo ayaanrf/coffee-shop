@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Visit</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=DM+Sans:wght@400;500;700&display=swap">
+<style>
+body{margin:0}
+a{color:inherit}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.35)}}
+.rise{animation:rise 0.7s cubic-bezier(0.2,0.7,0.2,1) both}
+.d1{animation-delay:0.08s}.d2{animation-delay:0.16s}.d3{animation-delay:0.24s}
+.dot{animation:pulse 2.4s ease-in-out infinite}
+.link{background-image:linear-gradient(currentColor,currentColor);background-size:0 2px;background-position:0 100%;background-repeat:no-repeat;transition:background-size 0.25s ease}
+.link:hover,a:hover .link{background-size:100% 2px}
+.hours{transition:translate 0.25s ease}
+.hours:hover{translate:8px 0}
+.note{transition:translate 0.25s ease}
+.note:hover{translate:0 -6px}
+@supports (animation-timeline:view()){.reveal{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 35%}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</helmet>
+<div style="background: #F2F2EE; color: #2B1D16; font-family: 'DM Sans', system-ui, sans-serif; font-size: 17px; line-height: 1.55; width: 100%; box-sizing: border-box">
+
+  <!-- NAV -->
+  <div class="rise" style="max-width: 1120px; margin: 0 auto; padding: 12px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px">
+    <a href="Main.dc.html" style="display: inline-flex; align-items: center; gap: 10px; min-height: 44px; text-decoration: none; font-family: 'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif; font-weight: 700; font-size: 22px; letter-spacing: -0.01em">
+      <span class="dot" style="display: inline-block; width: 14px; height: 14px; border-radius: 50%; background: {{accent}}"></span>
+      Ember Street Coffee
+    </a>
+    <nav style="display: flex; flex-wrap: wrap; gap: 4px 20px" aria-label="Main">
+      <a href="Main.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px; text-decoration: none; font-weight: 500"><span class="link">Home</span></a>
+      <a href="Menu.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px; text-decoration: none; font-weight: 500"><span class="link">Menu</span></a>
+      <a href="Story.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px; text-decoration: none; font-weight: 500"><span class="link">Our story</span></a>
+      <a href="Visit.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px; text-decoration: none; font-weight: 700"><span class="link" style="background-size: 100% 2px">Visit</span></a>
+    </nav>
+  </div>
+
+  <!-- HEADER -->
+  <div style="max-width: 1120px; margin: 0 auto; padding: 56px 24px 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px">
+    <h1 class="rise d1" style="margin: 0; font-family: 'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif; font-weight: 700; font-size: 64px; line-height: 1.05; letter-spacing: -0.025em">Come by</h1>
+    <p class="rise d2" style="margin: 0; max-width: 520px; font-size: 19px; color: #6B5C54">Walk in any time we are open. No booking, no queue, just a counter and a warm oven.</p>
+  </div>
+
+  <!-- ADDRESS AND HOURS -->
+  <div style="background: {{accent}}; color: #FFFFFF">
+    <div style="max-width: 1120px; margin: 0 auto; padding: 64px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 40px 64px">
+      <div class="reveal" style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+        <h2 style="margin: 0; font-family: 'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif; font-weight: 700; font-size: 36px; line-height: 1.1; letter-spacing: -0.02em">Find the door</h2>
+        <p style="margin: 0; font-size: 19px">[YOUR STREET ADDRESS]<br>[YOUR CITY]</p>
+        <p style="margin: 0">[YOUR PHONE NUMBER]<br>[YOUR EMAIL ADDRESS]</p>
+      </div>
+      <div class="reveal" style="flex: 1 1 320px; min-width: 0; max-width: 480px">
+        <h2 style="margin: 0 0 8px; font-family: 'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif; font-weight: 700; font-size: 22px">Hours</h2>
+        <div class="hours" style="display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.35)"><span>Monday to Friday</span><span style="white-space: nowrap">[OPEN] to [CLOSE]</span></div>
+        <div class="hours" style="display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.35)"><span>Saturday</span><span style="white-space: nowrap">[OPEN] to [CLOSE]</span></div>
+        <div class="hours" style="display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.35)"><span>Sunday</span><span style="white-space: nowrap">[OPEN] to [CLOSE]</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- GOOD TO KNOW -->
+  <div style="max-width: 1120px; margin: 0 auto; padding: 64px 24px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 32px 40px">
+    <div class="reveal" style="flex: 1 1 280px; min-width: 0">
+      <div class="note" style="padding-top: 24px; border-top: 2px solid #2B1D16; display: flex; flex-direction: column; gap: 10px">
+        <h2 style="margin: 0; font-family: 'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif; font-weight: 700; font-size: 26px; line-height: 1.15">Walk-ins only</h2>
+        <p style="margin: 0; color: #6B5C54">No bookings. If the bar is full, the patio usually has room.</p>
+      </div>
+    </div>
+    <div class="reveal" style="flex: 1 1 280px; min-width: 0">
+      <div class="note" style="padding-top: 24px; border-top: 2px solid #2B1D16; display: flex; flex-direction: column; gap: 10px">
+        <h2 style="margin: 0; font-family: 'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif; font-weight: 700; font-size: 26px; line-height: 1.15">Dogs welcome</h2>
+        <p style="margin: 0; color: #6B5C54">There is a water bowl by the patio door.</p>
+      </div>
+    </div>
+    <div class="reveal" style="flex: 1 1 280px; min-width: 0">
+      <div class="note" style="padding-top: 24px; border-top: 2px solid #2B1D16; display: flex; flex-direction: column; gap: 10px">
+        <h2 style="margin: 0; font-family: 'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif; font-weight: 700; font-size: 26px; line-height: 1.15">Bring your cup</h2>
+        <p style="margin: 0; color: #6B5C54">We will fill it. Reusable cups are always welcome.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- GETTING HERE -->
+  <div style="max-width: 1120px; margin: 0 auto; padding: 24px 24px 72px; box-sizing: border-box">
+    <div class="reveal" style="max-width: 640px; display: flex; flex-direction: column; gap: 10px">
+      <h2 style="margin: 0; font-family: 'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif; font-weight: 700; font-size: 26px; line-height: 1.15">Getting here</h2>
+      <p style="margin: 0; color: #6B5C54">[ADD DIRECTIONS, PARKING AND TRANSIT NOTES.]</p>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div style="max-width: 1120px; margin: 0 auto; padding: 24px 24px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px; border-top: 1px solid #DEDBD2; font-size: 15px; color: #6B5C54">
+    <span>© 2026 Ember Street Coffee</span>
+    <nav style="display: flex; flex-wrap: wrap; gap: 4px 20px" aria-label="Footer">
+      <a href="Main.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; color: #2B1D16; text-decoration: none"><span class="link">Home</span></a>
+      <a href="Menu.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; color: #2B1D16; text-decoration: none"><span class="link">Menu</span></a>
+      <a href="Story.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; color: #2B1D16; text-decoration: none"><span class="link">Our story</span></a>
+    </nav>
+  </div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#2441B8","options":["#2441B8","#1F6B54","#B5432A","#2B1D16"]},"$preview":{"width":1280,"height":1250}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { accent: this.props.accent ?? '#2441B8' };
+  }
+}
+</script>
+</body>
+</html>
